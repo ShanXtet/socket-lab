@@ -12,10 +12,10 @@ except socket.error as err:
 port = 80
 
 try: 
-    host_ip = socket.gethostbyname('www.google.com')
+    host_ip = socket.gethostbyname('bot.tech4uall.com')
 except socket.gaierror:
     print("There was an error resolving the host")
     sys.exit()
 # connecting to the server
 s.connect((host_ip, port))
-print("The socket has successfully connected to www.google.com on port 80")
+print("The socket has successfully connected to ICTI Platform on port 80")
