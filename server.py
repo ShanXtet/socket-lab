@@ -10,7 +10,7 @@ print("Socket successfully created")
 port = 12345
 # socket မှာ ip address နဲ့ port number ကို bind လုပ်
 # '' ဆိုတာက localhost ကို ဆိုလိုတာပါ
-s.bind(('', port)) 
+s.bind(('localhost', port)) 
 print ("socket binded to %s" %(port)) 
 
 # server က  listen mode ဖြင့် client ရဲ့ request တွေကိုလက်ခံဖို့ ပြင်ဆင်ထား
