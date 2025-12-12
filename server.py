@@ -6,7 +6,8 @@ s = socket.socket();
 # Because these are the default parameters for socket.socket()
 # Defalut parameters are AF_INET and SOCK_STREAM
 print("Socket successfully created")
-
+def myname():
+    print("myname")
 port = 12345
 # socket မှာ ip address နဲ့ port number ကို bind လုပ်
 # '' ဆိုတာက localhost ကို ဆိုလိုတာပါ
@@ -30,5 +31,3 @@ while True:
     c.send("Thank you for connecting".encode())
     c.close()
     break
-
-
